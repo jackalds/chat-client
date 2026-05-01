@@ -2,7 +2,9 @@
 
 Frontend for a real-time chat app built with React, Vite, and Socket.IO.
 
-**Author:** Paul Ferreira
+## Author
+
+**Paul Ferreira** ([@jackalds](https://github.com/jackalds))
 
 ## Tech Stack
 
