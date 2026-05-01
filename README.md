@@ -37,4 +37,4 @@ Frontend for a real-time chat app built with React, Vite, and Socket.IO.
 ## Backend Setup (required)
 
 This frontend expects your server at `http://localhost:5000`.
-Get the backend from `XXX`.
+Get the backend from `https://github.com/jackalds/ts-chat-server`.

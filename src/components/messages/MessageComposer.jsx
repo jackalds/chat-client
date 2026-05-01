@@ -11,6 +11,7 @@ function MessageComposer({ conversationId, onSendMessage }) {
 
 	const handleSendMessage = () => {
 		onSendMessage(conversationId, message);
+		setMessage("");
 	};
 
 	const handleKeyDown = (e) => {
